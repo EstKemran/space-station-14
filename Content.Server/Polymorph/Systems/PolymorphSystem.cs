@@ -390,7 +390,7 @@ public sealed partial class PolymorphSystem : EntitySystem
             {
                 while (enumerator.MoveNext(out var slot))
                 {
-                    _inventory.TryUnequip(uid, slot.ID);
+                    _inventory.TryUnequip(uid, slot.ID, silent: true, force: true); //SS220-geras-headwear
                 }
             }
 
